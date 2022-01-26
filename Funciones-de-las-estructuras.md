@@ -40,3 +40,6 @@ objetos que los poseen
 
 ejemplos 
 el esqueleto protege nuestros órganos internos, la carcasa
+ 
+**esqueleto **
+![](https://curiosoando.com/wp-content/uploads/2020/03/esqueleto-humano-homo-sapiens.jpg)
