@@ -43,3 +43,8 @@ el esqueleto protege nuestros órganos internos, la carcasa
  
 **esqueleto **
 ![](https://curiosoando.com/wp-content/uploads/2020/03/esqueleto-humano-homo-sapiens.jpg)
+
+carcasa 
+
+
+![](https://falabella.scene7.com/is/image/FalabellaCO/8210511_1?wid=800&hei=800&qlt=70)
